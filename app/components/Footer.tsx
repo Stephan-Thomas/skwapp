@@ -11,9 +11,9 @@ const Footer = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-white shadow-md text-gray-500 p-4 sm:p-6 md:flex md:justify-between md:items-center">
-      <div className="container mx-auto flex justify-between items-center z-40">
-        <a href="" className="text-2xl font-bold">
+    <footer className="bg-white shadow-md text-gray-500 flex md:justify-between md:items-center">
+      <div className="flex flex-col justify-between w-full mx-5 md:flex-row items-center z-40 h-fit p-3">
+        <a href="#" className="text-2xl font-bold">
           Skwapp
         </a>
         <div className="flex">
@@ -41,20 +41,14 @@ const Footer = () => {
           >
             <Twitter />
           </Link>
-          <p className="hover:bg-gray-600 hover:text-white hover:rounded-full p-1">
-            {"\u20A6"} NGN
-          </p>
+          <div className="flex">
+            <p className="hover:bg-gray-600 hover:text-white hover:rounded-full p-1">
+              {"\u20A6"} NGN
+            </p>
+          </div>
         </div>
       </div>
-
-      <div className="md:hidden flex items-center">
-        <button
-          onClick={() => {
-            setIsOpen(!isOpen);
-          }}
-        ></button>
-      </div>
-    </nav>
+    </footer>
   );
 };
 

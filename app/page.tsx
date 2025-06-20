@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "./components/Navbar";
 import HorizontalScroll from "./components/Horizontal-slider";
 import Footer from "./components/Footer";
+import Dropdown from "./components/Dropdown";
 
 const home = () => {
   return (
@@ -10,7 +11,7 @@ const home = () => {
       <Navbar />
       <main className="bg-white">
         <section className="bg-green-300 text-white w-screen  h-screen flex flex-col justify-start relative">
-          <div className="bg-opacity-50 z-30 mt-60 ml-5">
+          <div className="bg-opacity-50 z-30 mt-48 md:mt-60 ml-5">
             <h1 className="text-6xl">
               Our freelancers <br /> will take it from here
             </h1>
@@ -107,7 +108,7 @@ const home = () => {
               <h1 className="text-4xl">
                 Instant results. <br /> Top talent
               </h1>
-              <p>
+              <p className="w-full">
                 Get what you need faster from freelancers who trained their own
                 personal AI Creation Models. Now you can browse, prompt, and
                 generate instantly. And if you need a tweak or change, the
@@ -221,7 +222,7 @@ const home = () => {
 
         <article className="m-10 pt-6 pb-0 px-6">
           <h1 className="text-4xl text-black">Made on Skwapp</h1>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 auto-rows-fr">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 auto-rows-fr">
             <img
               src="/images/product.jpg"
               alt="tests"
@@ -309,7 +310,7 @@ const home = () => {
             Join Skwapp
           </button>
         </article>
-        <article className="bg-white text-gray-400 justify-evenly flex gap-4">
+        <article className="bg-white text-gray-400 justify-evenly block px-4 md:flex gap-4 space-y-4 ">
           <ul className="space-y-4">
             <p className=" text-gray-800 font-bold">Categories</p>
             <li>
@@ -446,6 +447,8 @@ const home = () => {
             </li>
           </ul>
         </article>
+
+        <Dropdown />
       </main>
 
       <Footer />
